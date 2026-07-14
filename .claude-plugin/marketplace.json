@@ -1,0 +1,13 @@
+{
+  "name": "aml-lint",
+  "owner": {
+    "name": "Andy An"
+  },
+  "plugins": [
+    {
+      "name": "aml-lint",
+      "source": "./",
+      "description": "AML/CTF compliance risk awareness for code touching AUSTRAC-regulated domains."
+    }
+  ]
+}
